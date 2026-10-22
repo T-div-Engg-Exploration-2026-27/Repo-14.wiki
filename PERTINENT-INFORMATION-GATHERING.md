@@ -81,6 +81,19 @@ Selected solution: A combination of a stable mechanical structure, low-voltage m
 7. COMPONENT AND COST ESTIMATION 
 
 Table 2: Preliminary Component and Cost Estimation  
-Sl. No.  Component  Quantity 
-1 2 Arduino UNO-compatible board Base frame and structural materials 1 Approx. Cost ( ) 400–700 1 set 3 4 Mounting plate and brackets Position sensor 1 set 300–700 150–350 1 5 6 Tilt sensor LED indicators 1 100–250 50–150 1 set 7 8 Push-button switches Emergency-stop switch 2–3 30–80 50–120 1 9 10 Buzzer Low-voltage regulated power supply 1 100–250 20–60 1 11 12 Connecting wires and connectors Protective enclosure 1 set 150–300 100–200 1 13 14 LCD display (optional) Fasteners and assembly materials 1 100–250 150–300 1 set 100–200
-
+| Sl. No. | Component | Quantity | Approx. Cost (₹) |
+|---------|-----------|----------|------------------|
+| 1 | Arduino UNO-compatible board | 1 | 400–700 |
+| 2 | Base frame and structural materials | 1 set | 300–700 |
+| 3 | Mounting plate and brackets | 1 set | 150–350 |
+| 4 | Position sensor | 1 | 100–250 |
+| 5 | Tilt sensor | 1 | 50–150 |
+| 6 | LED indicators | 1 set | 30–80 |
+| 7 | Push-button switches | 2–3 | 50–120 |
+| 8 | Emergency-stop switch | 1 | 100–250 |
+| 9 | Buzzer | 1 | 20–60 |
+| 10 | Low-voltage regulated power supply | 1 | 150–300 |
+| 11 | Connecting wires and connectors | 1 set | 100–200 |
+| 12 | Protective enclosure | 1 | 100–250 |
+| 13 | LCD display (optional) | 1 | 150–300 |
+| 14 | Fasteners and assembly materials | 1 set | 100–200 |
