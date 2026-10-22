@@ -69,7 +69,8 @@ The final component selection depends on the model's dimensions, operating requi
 Existing launch-support arrangements may require manual checking of structural position and system status. For an educational demonstration, a compact   model is needed that provides stable support, clear status indications, and a straightforward way to demonstrate monitoring and emergency-stop functions. The proposed design addresses this need through a mechanical support structure integrated with a low-voltage electronic monitoring system.
 
 # 6. DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT 
-## Solution 1: Fixed Support Structure A rigid base and supporting columns can provide a stable platform for demonstrating launch-support principles. ## Solution 2: Adjustable Mechanical Platform Adjustable brackets can demonstrate how mechanical positioning is achieved and maintained. 
+## Solution 1: Fixed Support Structure A rigid base and supporting columns can provide a stable platform for demonstrating launch-support principles. 
+## Solution 2: Adjustable Mechanical Platform Adjustable brackets can demonstrate how mechanical positioning is achieved and maintained. 
 ## Solution 3: Electronic Position Monitoring Position and tilt sensors can provide information about the model's alignment and stability.
 ## Solution 4: Visual and Audible Indicators LEDs and a buzzer can communicate normal, warning, and fault states. 
 ## Solution 5: Microcontroller-Based Monitoring A microcontroller can collect sensor readings, evaluate predefined conditions, and update the status indicators. 
