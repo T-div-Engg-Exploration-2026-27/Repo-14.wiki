@@ -97,3 +97,22 @@ Table 2: Preliminary Component and Cost Estimation
 | 12 | Protective enclosure | 1 | 100–250 |
 | 13 | LCD display (optional) | 1 | 150–300 |
 | 14 | Fasteners and assembly materials | 1 set | 100–200 |
+
+Estimated total: Approximately 1,800–3,860, depending on the components selected and locally available prices. 
+Note: These are preliminary estimates for an educational monitoring model, not supplier quotations. The total excludes specialized equipment, laboratory charges, and additional fabrication costs.
+
+
+8. EXPECTED OUTCOME 
+ • Demonstrates the importance of structural stability. 
+ • Explains the function of mechanical support components. 
+ • Uses sensors to monitor position and tilt. 
+ • Demonstrates microcontroller-based status monitoring. 
+ • Provides visual and audible warning indications. 
+ • Illustrates the importance of emergency-stop functionality.
+ • Shows integration of mechanical and electronic subsystems.
+
+9. CONCLUSION 
+ 
+The study of a rocket launching machine provides an opportunity to understand mechanical design, electronic monitoring, structural stability, and safety engineering. The proposed educational model integrates a supporting frame with sensors, a microcontroller, status indicators, and an emergency-stop function. These features provide a practical way to demonstrate engineering principles associated with launch-support systems. The project emphasizes stability, monitoring, and safe operation while avoiding the construction of propulsion or ignition mechanisms. 
+
+10. REFERENCES
