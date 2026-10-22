@@ -112,7 +112,6 @@ Note: These are preliminary estimates for an educational monitoring model, not s
  • Shows integration of mechanical and electronic subsystems.
 
 9. CONCLUSION 
- 
 The study of a rocket launching machine provides an opportunity to understand mechanical design, electronic monitoring, structural stability, and safety engineering. The proposed educational model integrates a supporting frame with sensors, a microcontroller, status indicators, and an emergency-stop function. These features provide a practical way to demonstrate engineering principles associated with launch-support systems. The project emphasizes stability, monitoring, and safe operation while avoiding the construction of propulsion or ignition mechanisms. 
 
 10. REFERENCES
