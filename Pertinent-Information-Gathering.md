@@ -1,3 +1,5 @@
+
+
 # 1.INTRODUCTION 
 Rocket launching systems support and guide rockets during the initial stage of flight. A properly designed launch-support system must provide stability, reliable monitoring, and suitable safety measures. Traditional arrangements may require manual positioning, stability checks, and continuous supervision. For an educational demonstration, these functions can be explored through a stable support frame, adjustable positioning, electronic monitoring, and safety indicators. The proposed project is an educational model demonstrating launch-pad design, structural stability, control systems, and safety monitoring. It may include a supporting frame, position sensors, a microcontroller, an indicator panel, and an emergency-stop function. It does not include rocket propulsion or ignition construction.
  
